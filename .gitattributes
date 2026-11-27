@@ -1,0 +1,9 @@
+# Satir sonlarini Linux standardinda (LF) tut
+* text=auto eol=lf
+
+# C kaynak ve baslik dosyalari
+*.c text diff=c
+*.h text diff=c
+
+# Markdown ve dokumantasyon
+*.md text

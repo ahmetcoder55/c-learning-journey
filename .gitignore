@@ -1,0 +1,50 @@
+# Derlenmiş çalıştırılabilir dosyalar ve ara çıktılar
+*.out
+*.exe
+*.o
+*.obj
+*.so
+*.a
+a.out
+
+# Hata ayıklama (Debug) ve bellek dökümü dosyaları
+*.dSYM/
+core
+vgcore.*
+
+# Klasör içindeki uzantısız Linux binary dosyaları (sadece .c, .h ve .md kalsın)
+01_temeller/*
+!01_temeller/*.c
+!01_temeller/*.h
+!01_temeller/*.md
+
+02_kontrol_ve_donguler/*
+!02_kontrol_ve_donguler/*.c
+!02_kontrol_ve_donguler/*.h
+!02_kontrol_ve_donguler/*.md
+
+03_fonksiyonlar_ve_diziler/*
+!03_fonksiyonlar_ve_diziler/*.c
+!03_fonksiyonlar_ve_diziler/*.h
+!03_fonksiyonlar_ve_diziler/*.md
+
+04_pointers_ve_bellek/*
+!04_pointers_ve_bellek/*.c
+!04_pointers_ve_bellek/*.h
+!04_pointers_ve_bellek/*.md
+
+05_structs_ve_dosya_islemleri/*
+!05_structs_ve_dosya_islemleri/*.c
+!05_structs_ve_dosya_islemleri/*.h
+!05_structs_ve_dosya_islemleri/*.md
+
+06_mini_projeler/*
+!06_mini_projeler/*.c
+!06_mini_projeler/*.h
+!06_mini_projeler/*.md
+!06_mini_projeler/Makefile
+
+# Editör ve işletim sistemi kalıntıları
+.vscode/
+.DS_Store
+*~
